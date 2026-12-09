@@ -9,6 +9,6 @@ identifier.
 ```bash
 catgirl-id -h # print help message
 catgirl-id path/to/file # if file contains catgirl-id, then prints hash. otherwise injects catgirl-id
-catgirl-id -epath/to/file # extracts catgirl image to "path/to/file.catgirl.{{img_ext}}""#
+catgirl-id -epath/to/file # extracts catgirl image to "path/to/file.catgirl.{{img_ext}}"
 ```
 
